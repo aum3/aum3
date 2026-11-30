@@ -1,6 +1,6 @@
 <img width="1531" height="282" alt="header (1)" src="https://github.com/user-attachments/assets/05f95deb-288c-48cc-acf2-337f7beb22f6" />
 
-<sub>Mesh-based bayesian optimisation being performed on sphere-like mesh. Colour represents the prior mean function <i>μ</i>(<i>x</i>) at each stage.</sub>
+<sub>Mesh-based Bayesian optimisation being performed on sphere-like mesh. Colour represents the posterior mean function <i>μ</i>(<i>x</i>) at each stage.</sub>
 
 <hr />
 
